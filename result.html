@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h2>Prediction Result</h2>
+
+    <h3>{{ prediction }}</h3>
+    <p>Fraud Probability: {{ probability }}%</p>
+
+    <a href="/">Check another transaction</a>
+</body>
+</html>

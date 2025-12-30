@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UPI Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h2>UPI Fraud Detection</h2>
+
+    <form action="/predict" method="post">
+
+        <label>Transaction Step:</label>
+        <input type="number" name="step" required><br><br>
+
+        <label>Transaction Type:</label>
+        <select name="type">
+            <option value="PAYMENT">PAYMENT</option>
+            <option value="TRANSFER">TRANSFER</option>
+            <option value="CASH_OUT">CASH_OUT</option>
+            <option value="DEBIT">DEBIT</option>
+        </select><br><br>
+
+        <label>Amount:</label>
+        <input type="number" step="0.01" name="amount" required><br><br>
+
+        <label>Sender Old Balance:</label>
+        <input type="number" step="0.01" name="oldbalanceOrg" required><br><br>
+
+        <label>Sender New Balance:</label>
+        <input type="number" step="0.01" name="newbalanceOrig" required><br><br>
+
+        <label>Receiver Old Balance:</label>
+        <input type="number" step="0.01" name="oldbalanceDest" required><br><br>
+
+        <label>Receiver New Balance:</label>
+        <input type="number" step="0.01" name="newbalanceDest" required><br><br>
+
+        <button type="submit">Check Fraud</button>
+
+    </form>
+</body>
+</html>
